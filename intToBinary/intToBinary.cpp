@@ -1,3 +1,8 @@
+/* this program converts int to binary upto value 255, and then divide them into high
+and low nibbles, the values are shown in binary and decimal for nibbles.*/
+
+/* worked on 14-Jan-2026 */
+
 #include<stdio.h>
 #include<math.h>
 int main()
